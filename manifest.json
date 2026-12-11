@@ -1,0 +1,28 @@
+
+{
+  "id": "./",
+  "name": "Microplastic Research E-Laboratory",
+  "short_name": "Microplastic Lab",
+  "description": "A digital laboratory for microplastic research, image analysis, literature review and environmental monitoring.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#003B70",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
