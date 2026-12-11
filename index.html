@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#003B70">
+  <meta name="description" content="A digital laboratory for microplastic research, image analysis, literature review and environmental monitoring.">
+  <title>Microplastic Research E-Laboratory</title>
+  <link rel="manifest" href="./manifest.json">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: linear-gradient(145deg, #003B70, #007f91);
+      text-align: center;
+    }
+    main { max-width: 520px; }
+    img { width: 150px; height: 150px; object-fit: contain; }
+    h1 { font-size: 28px; }
+    p { line-height: 1.6; }
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 28px;
+      border-radius: 10px;
+      background: #fff;
+      color: #003B70;
+      font-weight: bold;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="./icons/icon-512.png" alt="Microplastic Research logo">
+    <h1>Microplastic Research E-Laboratory</h1>
+    <p>Detect • Analyze • Protect</p>
+    <p>Explore microplastic research, image analysis, literature,
+       charts, maps and environmental reports.</p>
+    <a href="https://microplastic-e-lab-gwrund2xfrwmrpdgof9tz.streamlit.app/">
+      Open Research Laboratory
+    </a>
+  </main>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js");
+      });
+    }
+  </script>
+</body>
+</html>
